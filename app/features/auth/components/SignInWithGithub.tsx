@@ -10,7 +10,7 @@ export function SignInWithGithub() {
     const { error } = await authClient.signIn.social({
       provider: "github",
       newUserCallbackURL: "/welcome",
-      callbackURL: "/",
+      callbackURL: "/dashboard",
     });
 
     if (error) {

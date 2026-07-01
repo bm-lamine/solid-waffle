@@ -32,7 +32,9 @@ export const auth = betterAuth({
 
   plugins: [
     magicLink({
-      async sendMagicLink() {},
+      async sendMagicLink({ email, url }) {
+        console.dir({ email, url });
+      },
     }),
   ],
 

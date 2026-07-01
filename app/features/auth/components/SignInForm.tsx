@@ -50,7 +50,7 @@ export default function SignInForm({
     const { error } = await authClient.signIn.magicLink({
       email: output.email,
       newUserCallbackURL: "/welcome",
-      callbackURL: "/",
+      callbackURL: "/dashboard",
     });
 
     if (error) {
