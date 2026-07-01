@@ -1,5 +1,5 @@
 import { redirect } from "react-router";
-import { SignOutButton } from "~/features/auth/components/SignOutButton";
+import SignOutButton from "~/features/auth/components/SignOutButton";
 import { auth } from "~/utils/auth/server";
 import type { Route } from "./+types";
 

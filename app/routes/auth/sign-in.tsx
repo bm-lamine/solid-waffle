@@ -1,6 +1,6 @@
 import { redirect } from "react-router";
 import SignInForm from "~/features/auth/components/SignInForm";
-import { AppLogo } from "~/shared/components/AppLogo";
+import AppLogo from "~/shared/components/AppLogo";
 import { auth } from "~/utils/auth/server";
 import type { Route } from "./+types/sign-in";
 

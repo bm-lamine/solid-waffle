@@ -36,7 +36,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         {children}
         <ScrollRestoration />
         <Scripts />
-        <Toaster richColors />
+        <Toaster closeButton />
       </body>
     </html>
   );

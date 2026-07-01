@@ -1,16 +1,20 @@
-import { InfinityIcon } from "@phosphor-icons/react";
-import { Link } from "react-router";
-import { buttonVariants } from "~/shared/components/ui/button";
+import { RiInfinityLine } from "@remixicon/react";
+import { Link, type LinkProps } from "react-router";
 import { cn } from "~/shared/lib/utils";
 
-export function AppLogo() {
+const AppLogo = ({ className }: Partial<LinkProps>) => {
   return (
     <Link
-      to={"/"}
-      className={cn(buttonVariants({ variant: "ghost", size: "lg" }))}
+      to="/"
+      className={cn(
+        "flex items-center justify-start gap-x-2 font-sans [&_svg:not([class*='size-'])]:size-4",
+        className,
+      )}
     >
-      <InfinityIcon />
+      <RiInfinityLine />
       Infinity Inc.
     </Link>
   );
-}
+};
+
+export default AppLogo;

@@ -1,4 +1,4 @@
-import { GoogleLogoIcon } from "@phosphor-icons/react";
+import { RiGoogleFill } from "@remixicon/react";
 import { useId } from "react";
 import { Button } from "~/shared/components/ui/button";
 import { authClient } from "~/utils/auth/client";
@@ -21,8 +21,8 @@ export function SignInWithGoogle() {
 
   return (
     <Button id={id} onClick={onClick} variant="outline" type="button">
-      <GoogleLogoIcon />
-      Login with Google
+      <RiGoogleFill />
+      Sign in with Google
     </Button>
   );
 }

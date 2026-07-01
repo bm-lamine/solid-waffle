@@ -1,4 +1,4 @@
-import { GithubLogoIcon } from "@phosphor-icons/react";
+import { RiGithubFill } from "@remixicon/react";
 import { useId } from "react";
 import { Button } from "~/shared/components/ui/button";
 import { authClient } from "~/utils/auth/client";
@@ -21,8 +21,8 @@ export function SignInWithGithub() {
 
   return (
     <Button id={id} onClick={onClick} variant="outline" type="button">
-      <GithubLogoIcon />
-      Login with Github
+      <RiGithubFill />
+      Sign in with Github
     </Button>
   );
 }

@@ -1,17 +1,19 @@
 {
   "$schema": "https://ui.shadcn.com/schema.json",
-  "style": "base-mira",
+  "style": "base-maia",
   "rsc": false,
   "tsx": true,
   "tailwind": {
     "config": "",
     "css": "app/app.css",
-    "baseColor": "mauve",
+    "baseColor": "stone",
     "cssVariables": true,
     "prefix": ""
   },
-  "iconLibrary": "hugeicons",
+  "iconLibrary": "remixicon",
   "rtl": false,
+  "menuColor": "inverted",
+  "menuAccent": "bold",
   "aliases": {
     "components": "~/shared/components",
     "utils": "~/shared/lib/utils",
@@ -19,7 +21,5 @@
     "lib": "~/shared/lib",
     "hooks": "~/shared/hooks"
   },
-  "menuColor": "inverted-translucent",
-  "menuAccent": "subtle",
   "registries": {}
 }

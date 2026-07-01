@@ -1,4 +1,4 @@
-import AuthGate from "~/shared/components/AuthGate";
+import Hero from "~/shared/components/Hero";
 import type { Route } from "./+types/home";
 
 export function meta({}: Route.MetaArgs) {
@@ -10,14 +10,8 @@ export function meta({}: Route.MetaArgs) {
 
 export default function Home() {
   return (
-    <div className="min-h-screen flex items-center justify-center flex-col gap-6">
-      <p>my simple react router app</p>
-
-      <AuthGate
-        auth={<p>You are authenticated</p>}
-        guest={<p>You are not authenticated</p>}
-        pending={<p>Loading...</p>}
-      />
+    <div className="min-h-svh flex items-center justify-center flex-col gap-6">
+      <Hero />
     </div>
   );
 }

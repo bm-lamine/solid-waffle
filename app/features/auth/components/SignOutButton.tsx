@@ -1,10 +1,11 @@
+import { RiLogoutBoxLine } from "@remixicon/react";
 import { useId } from "react";
 import { useNavigate } from "react-router";
 import { toast } from "sonner";
 import { Button } from "~/shared/components/ui/button";
 import { authClient } from "~/utils/auth/client";
 
-export function SignOutButton() {
+const SignOutButton = () => {
   const id = useId();
   const navigate = useNavigate();
 
@@ -17,14 +18,17 @@ export function SignOutButton() {
     }
 
     if (data.success) {
-      navigate("/auth/sign-in");
+      navigate("/auth/sign-in", { replace: true });
       toast.success("Signed out successfully");
     }
   };
 
   return (
     <Button id={id} onClick={onClick} variant={"destructive"}>
+      <RiLogoutBoxLine />
       Sign Out
     </Button>
   );
-}
+};
+
+export default SignOutButton;
